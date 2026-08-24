@@ -65,10 +65,16 @@ export function useTenderDecisionMutation() {
         (current) => {
           if (!current) return current
 
+          // Only a tender the stream was still showing counts against the total.
+          const wasPending = current.pages.some((page) =>
+            page.results.some((tender) => tender.id === tenderId),
+          )
+
           return {
             ...current,
             pages: current.pages.map((page) => ({
               ...page,
+              total: wasPending ? Math.max(0, page.total - 1) : page.total,
               results: page.results.filter((tender) => tender.id !== tenderId),
             })),
           }
