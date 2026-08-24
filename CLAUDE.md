@@ -68,6 +68,7 @@ is off).
 | `npm run build` | `tsc -b` then `vite build` |
 | `npm run preview` | Serve the production build |
 | `npm run lint` | ESLint over the whole repo |
+| `npm run typecheck` | `tsc -b --noEmit` across both tsconfig projects |
 
 ## Conventions
 
