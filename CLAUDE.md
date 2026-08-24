@@ -70,6 +70,7 @@ is off).
 | `npm run lint` | `biome check .` — lint + format check + import sorting |
 | `npm run lint:fix` | Same, applying every safe fix |
 | `npm run typecheck` | `tsc -b --noEmit` across both tsconfig projects |
+| `npm run check` | `lint` + `typecheck` — the gate to run before calling work done |
 
 ## Conventions
 
@@ -79,3 +80,7 @@ is off).
 - `package-lock.json` and the `backend-mock/database.js` fixture are excluded
   from Biome so the dataset keeps its original shape.
 - ESM everywhere (`"type": "module"`), including `backend-mock`.
+- `npm run check` is wired as a Claude Code **Stop hook**
+  (`.claude/settings.json` -> `.claude/hooks/check.sh`): it runs automatically
+  when a task finishes and blocks the stop, feeding the errors back, if Biome or
+  `tsc` fail.
