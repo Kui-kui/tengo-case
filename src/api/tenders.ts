@@ -25,11 +25,9 @@ export const tendersQueryKeys = {
 
 export type TendersPage = {
   results: Tender[]
-  /**
-   * Whether the API had more tenders to give when the page was fetched. Recorded here rather
-   * than derived from `results`, which shrinks as decided tenders are dropped from the cache.
-   */
   hasMore: boolean
+  /** Tenders left to decide on. Kept per page so the cache can decrement it on a decision. */
+  total: number
 }
 
 /** Pages through `/tenders/search`, one page per `TENDERS_PAGE_SIZE` tenders. */
@@ -37,8 +35,8 @@ export function useTendersInfiniteQuery() {
   return useInfiniteQuery({
     queryKey: tendersQueryKeys.search(TENDERS_PAGE_SIZE),
     queryFn: async ({ pageParam }): Promise<TendersPage> => {
-      const { results } = await searchTenders({ skip: pageParam, take: TENDERS_PAGE_SIZE })
-      return { results, hasMore: results.length === TENDERS_PAGE_SIZE }
+      const { data, metadata } = await searchTenders({ skip: pageParam, take: TENDERS_PAGE_SIZE })
+      return { results: data, hasMore: metadata.hasMore, total: metadata.total }
     },
     initialPageParam: 0,
     // The backend drops tenders that already carry an interaction *before* paginating, so
@@ -46,7 +44,7 @@ export function useTendersInfiniteQuery() {
     // from how many tenders we still hold keeps the cursor aligned with that filtering.
     getNextPageParam: (lastPage, allPages) => {
       if (!lastPage.hasMore) return undefined
-      return allPages.reduce((total, page) => total + page.results.length, 0)
+      return allPages.reduce((loaded, page) => loaded + page.results.length, 0)
     },
   })
 }

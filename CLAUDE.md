@@ -36,9 +36,10 @@ There is no proxy configured in `vite.config.ts`, so the front end calls
 ## The mock API
 
 - `POST /tenders/search` — body `{ skip = 0, take = 10 }`. Returns
-  `{ pagination: { skip, take }, results }`. Tenders that already have an
-  interaction are filtered out **before** pagination, so `skip`-based paging
-  shifts as soon as a decision is recorded.
+  `{ metadata: { take, skip, hasMore, total }, data }`, where `total` counts every
+  tender still awaiting a decision. Tenders that already have an interaction are
+  filtered out **before** pagination, so `skip`-based paging shifts as soon as a
+  decision is recorded.
 - `POST /interactions/decisionStatus` — body `{ tenderId: number, decisionStatus:
   'TO_ANALYZE' | 'REJECTED' }`. Returns `200 {}`, or `400` on an invalid payload.
 
