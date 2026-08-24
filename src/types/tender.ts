@@ -41,3 +41,10 @@ export type TendersSearchResponse = {
   pagination: { skip: number; take: number }
   results: Tender[]
 }
+
+export type DecisionStatus = 'TO_ANALYZE' | 'REJECTED'
+
+export type DecisionStatusBody = {
+  tenderId: number
+  decisionStatus: DecisionStatus
+}
