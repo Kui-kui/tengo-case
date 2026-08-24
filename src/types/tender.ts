@@ -37,9 +37,17 @@ export type TendersSearchBody = {
   take?: number
 }
 
+export type TendersSearchMetadata = {
+  take: number
+  skip: number
+  hasMore: boolean
+  /** How many tenders are still awaiting a decision, the pagination window aside. */
+  total: number
+}
+
 export type TendersSearchResponse = {
-  pagination: { skip: number; take: number }
-  results: Tender[]
+  metadata: TendersSearchMetadata
+  data: Tender[]
 }
 
 export type DecisionStatus = 'TO_ANALYZE' | 'REJECTED'
