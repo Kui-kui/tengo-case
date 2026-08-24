@@ -3,7 +3,7 @@ export const tenders = [
         id: 1719840,
         title:
             "Concours de maitrise d'oeuvre restreint - deuxieme phase - remise des prestations - restructuration de l'ehpad auguste ridou vernon du centre hospitalier eure-seine",
-        cpvAsString: [],
+        cpvAsString: ['71200000', '71240000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:23:39.843Z',
@@ -114,7 +114,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71200000',
+                title: "Services d'architecture",
+            },
+            {
+                code: '71240000',
+                title: "Services d'architecture, d'ingénierie et de planification",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -124,7 +133,7 @@ export const tenders = [
         id: 1719839,
         title:
             'Maintenance des cloches et des paratonnerres de beaupréau-en-mauges',
-        cpvAsString: [],
+        cpvAsString: ['50700000', '50800000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:23:33.485Z',
@@ -241,7 +250,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '50700000',
+                title: "Services de réparation et d'entretien d'installations de bâtiments",
+            },
+            {
+                code: '50800000',
+                title: "Services divers d'entretien et de réparation",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -251,7 +269,7 @@ export const tenders = [
         id: 1719838,
         title:
             'Démolition et reconstruction du pont de pontacole sur le territoire de la communauté de communes briance sud haute vienne',
-        cpvAsString: [],
+        cpvAsString: ['45221111', '45000000'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:23:23.972Z',
@@ -353,11 +371,59 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170800,
+                reference: '1',
+                title: 'Génie civil et fondations',
+                description: '-',
+                valueInEur: 2400000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719838,
+                cpvAsString: ['45221111'],
+                createdAt: '2025-04-04T04:23:23.972Z',
+                updatedAt: '2025-04-04T04:23:23.972Z',
+                cpvs: [
+                    {
+                        code: '45221111',
+                        title: 'Travaux de construction de ponts routiers',
+                    },
+                ],
+            },
+            {
+                id: 2170801,
+                reference: '2',
+                title: "Ouvrages d'art et équipements de sécurité",
+                description: '-',
+                valueInEur: 860000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719838,
+                cpvAsString: ['45000000'],
+                createdAt: '2025-04-04T04:23:23.972Z',
+                updatedAt: '2025-04-04T04:23:23.972Z',
+                cpvs: [
+                    {
+                        code: '45000000',
+                        title: 'Travaux de construction',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45221111',
+                title: 'Travaux de construction de ponts routiers',
+            },
+            {
+                code: '45000000',
+                title: 'Travaux de construction',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -366,7 +432,7 @@ export const tenders = [
     {
         id: 1719837,
         title: 'Aménagement paysager stade aïta',
-        cpvAsString: [],
+        cpvAsString: ['45112700', '45212200'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:23:16.705Z',
@@ -483,7 +549,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45112700',
+                title: "Travaux d'aménagement paysager",
+            },
+            {
+                code: '45212200',
+                title: "Travaux de construction d'équipements sportifs",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -492,7 +567,7 @@ export const tenders = [
     {
         id: 1719836,
         title: 'Marché public à bon de commande - travaux divers de voirie',
-        cpvAsString: [],
+        cpvAsString: ['45233140'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:23:10.947Z',
@@ -605,11 +680,74 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170802,
+                reference: '1',
+                title: 'Voirie et chaussées',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719836,
+                cpvAsString: ['45233140'],
+                createdAt: '2025-04-04T04:23:10.947Z',
+                updatedAt: '2025-04-04T04:23:10.947Z',
+                cpvs: [
+                    {
+                        code: '45233140',
+                        title: 'Travaux routiers',
+                    },
+                ],
+            },
+            {
+                id: 2170803,
+                reference: '2',
+                title: 'Signalisation horizontale et verticale',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719836,
+                cpvAsString: ['45233140'],
+                createdAt: '2025-04-04T04:23:10.947Z',
+                updatedAt: '2025-04-04T04:23:10.947Z',
+                cpvs: [
+                    {
+                        code: '45233140',
+                        title: 'Travaux routiers',
+                    },
+                ],
+            },
+            {
+                id: 2170804,
+                reference: '3',
+                title: 'Bordures et trottoirs',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719836,
+                cpvAsString: ['45233140'],
+                createdAt: '2025-04-04T04:23:10.947Z',
+                updatedAt: '2025-04-04T04:23:10.947Z',
+                cpvs: [
+                    {
+                        code: '45233140',
+                        title: 'Travaux routiers',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45233140',
+                title: 'Travaux routiers',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -619,7 +757,7 @@ export const tenders = [
         id: 1719835,
         title:
             "Travaux d'aménagement d'une aire de stationnement -avenue pierre de coubertin au lycée de font-romeu odeillo via",
-        cpvAsString: [],
+        cpvAsString: ['45223300', '45233140'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:58.229Z',
@@ -739,7 +877,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45223300',
+                title: 'Travaux de construction de parkings',
+            },
+            {
+                code: '45233140',
+                title: 'Travaux routiers',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -864,7 +1011,7 @@ export const tenders = [
         id: 1719833,
         title:
             "Etude patrimoniale sur l'ensemble du territoire de confluence eaux, y compris schéma directeur, pgsse et stratégie de sobriété",
-        cpvAsString: [],
+        cpvAsString: ['71300000', '90712000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:40.431Z',
@@ -970,7 +1117,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71300000',
+                title: "Services d'ingénierie",
+            },
+            {
+                code: '90712000',
+                title: 'Planification environnementale',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -979,7 +1135,7 @@ export const tenders = [
     {
         id: 1719832,
         title: "Fourniture de produits d'hygiène et d'entretien",
-        cpvAsString: [],
+        cpvAsString: ['39830000', '33760000'],
         category: 'SUPPLIES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:34.084Z',
@@ -1092,11 +1248,78 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170805,
+                reference: '1',
+                title: "Produits d'entretien des locaux",
+                description: '-',
+                valueInEur: 48000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719832,
+                cpvAsString: ['39830000'],
+                createdAt: '2025-04-04T04:22:34.084Z',
+                updatedAt: '2025-04-04T04:22:34.084Z',
+                cpvs: [
+                    {
+                        code: '39830000',
+                        title: 'Produits de nettoyage',
+                    },
+                ],
+            },
+            {
+                id: 2170806,
+                reference: '2',
+                title: 'Hygiène corporelle',
+                description: '-',
+                valueInEur: 22000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719832,
+                cpvAsString: ['39830000'],
+                createdAt: '2025-04-04T04:22:34.084Z',
+                updatedAt: '2025-04-04T04:22:34.084Z',
+                cpvs: [
+                    {
+                        code: '39830000',
+                        title: 'Produits de nettoyage',
+                    },
+                ],
+            },
+            {
+                id: 2170807,
+                reference: '3',
+                title: 'Consommables papier',
+                description: '-',
+                valueInEur: 31000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719832,
+                cpvAsString: ['33760000'],
+                createdAt: '2025-04-04T04:22:34.084Z',
+                updatedAt: '2025-04-04T04:22:34.084Z',
+                cpvs: [
+                    {
+                        code: '33760000',
+                        title: 'Papier hygiénique, mouchoirs, essuie-mains et serviettes de table',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '39830000',
+                title: 'Produits de nettoyage',
+            },
+            {
+                code: '33760000',
+                title: 'Papier hygiénique, mouchoirs, essuie-mains et serviettes de table',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1105,7 +1328,7 @@ export const tenders = [
     {
         id: 1719831,
         title: "Creation d'un parking pour le cimetiere - rue de l'eglise",
-        cpvAsString: [],
+        cpvAsString: ['45223300'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:25.914Z',
@@ -1227,7 +1450,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45223300',
+                title: 'Travaux de construction de parkings',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1237,7 +1465,7 @@ export const tenders = [
         id: 1719830,
         title:
             "Assistance a la passation d'un marche public de services d'assurances responsabilite hospitaliere pour le centre hospitalier eure-seine",
-        cpvAsString: [],
+        cpvAsString: ['66510000', '79418000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:14.432Z',
@@ -1348,7 +1576,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '66510000',
+                title: "Services d'assurance",
+            },
+            {
+                code: '79418000',
+                title: "Services de conseil en matière d'acquisitions",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1358,7 +1595,7 @@ export const tenders = [
         id: 1719829,
         title:
             "Mission de maîtrise d'oeuvre pour la réalisation de la traversée d'agglomération de la voie verte v85",
-        cpvAsString: [],
+        cpvAsString: ['71322000', '71300000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:07.313Z',
@@ -1475,7 +1712,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71322000',
+                title: "Services de conception technique pour la construction d'ouvrages de génie civil",
+            },
+            {
+                code: '71300000',
+                title: "Services d'ingénierie",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1485,7 +1731,7 @@ export const tenders = [
         id: 1719828,
         title:
             "Travaux de renouvellement de la conduite d'eau potable de la grande rue à fallerans",
-        cpvAsString: [],
+        cpvAsString: ['45231300'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:22:01.393Z',
@@ -1591,7 +1837,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45231300',
+                title: "Travaux de construction de conduites d'eau et de canalisations d'eaux usées",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1601,7 +1852,7 @@ export const tenders = [
         id: 1719827,
         title:
             'Restauration de la tour ronde de la maison forte du site médiéval de quirieu',
-        cpvAsString: [],
+        cpvAsString: ['45454100', '45262500'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:21:53.903Z',
@@ -1714,11 +1965,59 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170808,
+                reference: '1',
+                title: 'Maçonnerie et pierre de taille',
+                description: '-',
+                valueInEur: 310000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719827,
+                cpvAsString: ['45262500'],
+                createdAt: '2025-04-04T04:21:53.903Z',
+                updatedAt: '2025-04-04T04:21:53.903Z',
+                cpvs: [
+                    {
+                        code: '45262500',
+                        title: 'Travaux de maçonnerie et de briquetage',
+                    },
+                ],
+            },
+            {
+                id: 2170809,
+                reference: '2',
+                title: 'Charpente et couverture',
+                description: '-',
+                valueInEur: 145000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719827,
+                cpvAsString: ['45261000'],
+                createdAt: '2025-04-04T04:21:53.903Z',
+                updatedAt: '2025-04-04T04:21:53.903Z',
+                cpvs: [
+                    {
+                        code: '45261000',
+                        title: 'Travaux de charpente et de couverture',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45454100',
+                title: 'Travaux de restauration',
+            },
+            {
+                code: '45262500',
+                title: 'Travaux de maçonnerie et de briquetage',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1728,7 +2027,7 @@ export const tenders = [
         id: 1719826,
         title:
             "Maitrise d'oeuvre pour la réhabilitation et l'extension de l'école françoise dolto à villedieu-la-blouère",
-        cpvAsString: [],
+        cpvAsString: ['71200000', '71240000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:21:17.648Z',
@@ -1845,7 +2144,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71200000',
+                title: "Services d'architecture",
+            },
+            {
+                code: '71240000',
+                title: "Services d'architecture, d'ingénierie et de planification",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1855,7 +2163,7 @@ export const tenders = [
         id: 1719825,
         title:
             'Remplacement de canalisations dans la cadre de la lutte contre les réseaux fuyards - prog 2025',
-        cpvAsString: [],
+        cpvAsString: ['45231300'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:18:23.668Z',
@@ -1964,7 +2272,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45231300',
+                title: "Travaux de construction de conduites d'eau et de canalisations d'eaux usées",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -1974,7 +2287,7 @@ export const tenders = [
         id: 1719824,
         title:
             "Travaux de requalification paysagere du parc dreher de la ville d'ablon-sur-seine",
-        cpvAsString: [],
+        cpvAsString: ['45112700'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:18:13.187Z',
@@ -2091,7 +2404,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45112700',
+                title: "Travaux d'aménagement paysager",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2101,7 +2419,7 @@ export const tenders = [
         id: 1719823,
         title:
             'Marché de fourniture de repas et livraison pour les besoins des bénéficiaires du ccas de la ville de rives',
-        cpvAsString: [],
+        cpvAsString: ['15894200', '55521200'],
         category: 'SUPPLIES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:18:05.934Z',
@@ -2214,11 +2532,59 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170810,
+                reference: '1',
+                title: 'Repas en liaison froide',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719823,
+                cpvAsString: ['15894200'],
+                createdAt: '2025-04-04T04:18:05.934Z',
+                updatedAt: '2025-04-04T04:18:05.934Z',
+                cpvs: [
+                    {
+                        code: '15894200',
+                        title: 'Repas préparés',
+                    },
+                ],
+            },
+            {
+                id: 2170811,
+                reference: '2',
+                title: 'Livraison et portage à domicile',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719823,
+                cpvAsString: ['55521200'],
+                createdAt: '2025-04-04T04:18:05.934Z',
+                updatedAt: '2025-04-04T04:18:05.934Z',
+                cpvs: [
+                    {
+                        code: '55521200',
+                        title: 'Services de livraison de repas',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '15894200',
+                title: 'Repas préparés',
+            },
+            {
+                code: '55521200',
+                title: 'Services de livraison de repas',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2228,7 +2594,7 @@ export const tenders = [
         id: 1719822,
         title:
             'Fourniture en liaison froide de repas pour le restaurant scolaire de bouvesse-quirieu',
-        cpvAsString: [],
+        cpvAsString: ['15894200', '55524000'],
         category: 'SUPPLIES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:18:00.070Z',
@@ -2345,7 +2711,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '15894200',
+                title: 'Repas préparés',
+            },
+            {
+                code: '55524000',
+                title: 'Services de restauration scolaire',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2355,7 +2730,7 @@ export const tenders = [
         id: 1719821,
         title:
             "Marché public de service relatif à une mission de maîtrise d'oeuvre concernant l'aménagement des cours d'école élémentaire et maternelle aristide briand à savigny-sur-orge en îlot fraicheur.",
-        cpvAsString: [],
+        cpvAsString: ['71240000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:17:53.451Z',
@@ -2461,7 +2836,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71240000',
+                title: "Services d'architecture, d'ingénierie et de planification",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2596,7 +2976,7 @@ export const tenders = [
         id: 1719819,
         title:
             "Rénovation du camping municipal et construction d'un local sanitaire",
-        cpvAsString: [],
+        cpvAsString: ['45212100', '45261000'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:14:09.722Z',
@@ -2709,11 +3089,97 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170812,
+                reference: '1',
+                title: 'Gros oeuvre',
+                description: '-',
+                valueInEur: 420000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719819,
+                cpvAsString: ['45000000'],
+                createdAt: '2025-04-04T04:14:09.722Z',
+                updatedAt: '2025-04-04T04:14:09.722Z',
+                cpvs: [
+                    {
+                        code: '45000000',
+                        title: 'Travaux de construction',
+                    },
+                ],
+            },
+            {
+                id: 2170813,
+                reference: '2',
+                title: 'Charpente et couverture',
+                description: '-',
+                valueInEur: 180000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719819,
+                cpvAsString: ['45261000'],
+                createdAt: '2025-04-04T04:14:09.722Z',
+                updatedAt: '2025-04-04T04:14:09.722Z',
+                cpvs: [
+                    {
+                        code: '45261000',
+                        title: 'Travaux de charpente et de couverture',
+                    },
+                ],
+            },
+            {
+                id: 2170814,
+                reference: '3',
+                title: 'Plomberie et sanitaires',
+                description: '-',
+                valueInEur: 96000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719819,
+                cpvAsString: ['45332000'],
+                createdAt: '2025-04-04T04:14:09.722Z',
+                updatedAt: '2025-04-04T04:14:09.722Z',
+                cpvs: [
+                    {
+                        code: '45332000',
+                        title: 'Travaux de plomberie et de pose de conduits',
+                    },
+                ],
+            },
+            {
+                id: 2170815,
+                reference: '4',
+                title: 'Électricité',
+                description: '-',
+                valueInEur: 74000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719819,
+                cpvAsString: ['45311000'],
+                createdAt: '2025-04-04T04:14:09.722Z',
+                updatedAt: '2025-04-04T04:14:09.722Z',
+                cpvs: [
+                    {
+                        code: '45311000',
+                        title: "Travaux de câblage et d'installations électriques",
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45212100',
+                title: "Travaux de construction d'installations de loisirs",
+            },
+            {
+                code: '45261000',
+                title: 'Travaux de charpente et de couverture',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2722,7 +3188,7 @@ export const tenders = [
     {
         id: 1719818,
         title: 'Entretien / location linge plat et tenues professionnelles',
-        cpvAsString: [],
+        cpvAsString: ['98310000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:13:29.118Z',
@@ -2847,7 +3313,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '98310000',
+                title: 'Services de blanchisserie et de nettoyage à sec',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2857,7 +3328,7 @@ export const tenders = [
         id: 1719817,
         title:
             "Réalisation d'une interconnexion aep entre la commune de gouy les groseillers et le siaep de la région d'oresmaux",
-        cpvAsString: [],
+        cpvAsString: ['45231300'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:13:19.270Z',
@@ -2980,7 +3451,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45231300',
+                title: "Travaux de construction de conduites d'eau et de canalisations d'eaux usées",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -2990,7 +3466,7 @@ export const tenders = [
         id: 1719816,
         title:
             'Requalification de la plaine sportive et culturelle des près du pont - marché « a » bâtiment / relance lots a2 maçonnerie et a6 menuiseries intérieures',
-        cpvAsString: [],
+        cpvAsString: ['45212200', '45000000'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:12:55.331Z',
@@ -3092,11 +3568,116 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170816,
+                reference: 'A1',
+                title: 'Terrassement et VRD',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719816,
+                cpvAsString: ['45233140'],
+                createdAt: '2025-04-04T04:12:55.331Z',
+                updatedAt: '2025-04-04T04:12:55.331Z',
+                cpvs: [
+                    {
+                        code: '45233140',
+                        title: 'Travaux routiers',
+                    },
+                ],
+            },
+            {
+                id: 2170817,
+                reference: 'A2',
+                title: 'Gros oeuvre',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719816,
+                cpvAsString: ['45000000'],
+                createdAt: '2025-04-04T04:12:55.331Z',
+                updatedAt: '2025-04-04T04:12:55.331Z',
+                cpvs: [
+                    {
+                        code: '45000000',
+                        title: 'Travaux de construction',
+                    },
+                ],
+            },
+            {
+                id: 2170818,
+                reference: 'A3',
+                title: 'Charpente métallique',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719816,
+                cpvAsString: ['45261000'],
+                createdAt: '2025-04-04T04:12:55.331Z',
+                updatedAt: '2025-04-04T04:12:55.331Z',
+                cpvs: [
+                    {
+                        code: '45261000',
+                        title: 'Travaux de charpente et de couverture',
+                    },
+                ],
+            },
+            {
+                id: 2170819,
+                reference: 'A4',
+                title: 'Menuiseries extérieures',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719816,
+                cpvAsString: ['45421000'],
+                createdAt: '2025-04-04T04:12:55.331Z',
+                updatedAt: '2025-04-04T04:12:55.331Z',
+                cpvs: [
+                    {
+                        code: '45421000',
+                        title: 'Travaux de menuiserie',
+                    },
+                ],
+            },
+            {
+                id: 2170820,
+                reference: 'A5',
+                title: 'Lots techniques - CVC et électricité',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719816,
+                cpvAsString: ['45331000'],
+                createdAt: '2025-04-04T04:12:55.331Z',
+                updatedAt: '2025-04-04T04:12:55.331Z',
+                cpvs: [
+                    {
+                        code: '45331000',
+                        title: "Travaux d'installation de chauffage, de ventilation et de climatisation",
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45212200',
+                title: "Travaux de construction d'équipements sportifs",
+            },
+            {
+                code: '45000000',
+                title: 'Travaux de construction',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3105,7 +3686,7 @@ export const tenders = [
     {
         id: 1719815,
         title: 'Remplacement baie radio frequence',
-        cpvAsString: [],
+        cpvAsString: ['32000000', '50330000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:12:45.238Z',
@@ -3217,7 +3798,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '32000000',
+                title: 'Équipements et appareils de radio, télévision et communication',
+            },
+            {
+                code: '50330000',
+                title: "Services d'entretien de matériel de télécommunications",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3227,7 +3817,7 @@ export const tenders = [
         id: 1719814,
         title:
             "Marché de travaux pour la désimperméabilisation et aménagement paysager de la cour d'école à oeting",
-        cpvAsString: [],
+        cpvAsString: ['45112700', '45214200'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:12:35.219Z',
@@ -3340,11 +3930,78 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170821,
+                reference: '1',
+                title: 'Désimperméabilisation et terrassement',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719814,
+                cpvAsString: ['45112700'],
+                createdAt: '2025-04-04T04:12:35.219Z',
+                updatedAt: '2025-04-04T04:12:35.219Z',
+                cpvs: [
+                    {
+                        code: '45112700',
+                        title: "Travaux d'aménagement paysager",
+                    },
+                ],
+            },
+            {
+                id: 2170822,
+                reference: '2',
+                title: 'Plantations et mobilier',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719814,
+                cpvAsString: ['45112700'],
+                createdAt: '2025-04-04T04:12:35.219Z',
+                updatedAt: '2025-04-04T04:12:35.219Z',
+                cpvs: [
+                    {
+                        code: '45112700',
+                        title: "Travaux d'aménagement paysager",
+                    },
+                ],
+            },
+            {
+                id: 2170823,
+                reference: '3',
+                title: 'Réseaux et gestion des eaux pluviales',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719814,
+                cpvAsString: ['45231300'],
+                createdAt: '2025-04-04T04:12:35.219Z',
+                updatedAt: '2025-04-04T04:12:35.219Z',
+                cpvs: [
+                    {
+                        code: '45231300',
+                        title: "Travaux de construction de conduites d'eau et de canalisations d'eaux usées",
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45112700',
+                title: "Travaux d'aménagement paysager",
+            },
+            {
+                code: '45214200',
+                title: "Travaux de construction d'établissements scolaires",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3353,7 +4010,7 @@ export const tenders = [
     {
         id: 1719813,
         title: 'Réhabilitation du réservoir de montagny',
-        cpvAsString: [],
+        cpvAsString: ['45247270', '45231300'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:12:28.664Z',
@@ -3465,7 +4122,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45247270',
+                title: 'Construction de réservoirs',
+            },
+            {
+                code: '45231300',
+                title: "Travaux de construction de conduites d'eau et de canalisations d'eaux usées",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3475,7 +4141,7 @@ export const tenders = [
         id: 1719812,
         title:
             'Exécution de services publics de transports réguliers pour la régie régionale des transports publics occitanie sud. département des pyrénées orientales',
-        cpvAsString: [],
+        cpvAsString: ['60112000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:12:13.986Z',
@@ -3581,7 +4247,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '60112000',
+                title: 'Services de transport routier public',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3716,7 +4387,7 @@ export const tenders = [
         id: 1719810,
         title:
             "Accord-cadre mono-attributaire de maîtrise d'oeuvre pour la réalisation de travaux de restauration des milieux aquatiques sur le bassin versant de l'aiguillon",
-        cpvAsString: [],
+        cpvAsString: ['71200000', '71240000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:08:07.998Z',
@@ -3827,7 +4498,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71200000',
+                title: "Services d'architecture",
+            },
+            {
+                code: '71240000',
+                title: "Services d'architecture, d'ingénierie et de planification",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3836,7 +4516,7 @@ export const tenders = [
     {
         id: 1719809,
         title: 'Travaux de rénovation de la mairie de bandraboua',
-        cpvAsString: [],
+        cpvAsString: ['45262690', '45000000'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:07:54.554Z',
@@ -3949,11 +4629,97 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170824,
+                reference: '1',
+                title: 'Gros oeuvre et démolition',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719809,
+                cpvAsString: ['45262690'],
+                createdAt: '2025-04-04T04:07:54.554Z',
+                updatedAt: '2025-04-04T04:07:54.554Z',
+                cpvs: [
+                    {
+                        code: '45262690',
+                        title: "Remise en état d'immeubles dégradés",
+                    },
+                ],
+            },
+            {
+                id: 2170825,
+                reference: '2',
+                title: 'Menuiseries et cloisonnement',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719809,
+                cpvAsString: ['45421000'],
+                createdAt: '2025-04-04T04:07:54.554Z',
+                updatedAt: '2025-04-04T04:07:54.554Z',
+                cpvs: [
+                    {
+                        code: '45421000',
+                        title: 'Travaux de menuiserie',
+                    },
+                ],
+            },
+            {
+                id: 2170826,
+                reference: '3',
+                title: 'Électricité et courants faibles',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719809,
+                cpvAsString: ['45311000'],
+                createdAt: '2025-04-04T04:07:54.554Z',
+                updatedAt: '2025-04-04T04:07:54.554Z',
+                cpvs: [
+                    {
+                        code: '45311000',
+                        title: "Travaux de câblage et d'installations électriques",
+                    },
+                ],
+            },
+            {
+                id: 2170827,
+                reference: '4',
+                title: 'Peinture et revêtements de sols',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719809,
+                cpvAsString: ['45000000'],
+                createdAt: '2025-04-04T04:07:54.554Z',
+                updatedAt: '2025-04-04T04:07:54.554Z',
+                cpvs: [
+                    {
+                        code: '45000000',
+                        title: 'Travaux de construction',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: false,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45262690',
+                title: "Remise en état d'immeubles dégradés",
+            },
+            {
+                code: '45000000',
+                title: 'Travaux de construction',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -3963,7 +4729,7 @@ export const tenders = [
         id: 1719808,
         title:
             "Travaux pour la mise en place d'installations de centrales photovoltaïques pour le compte du sideet",
-        cpvAsString: [],
+        cpvAsString: ['45261215', '09332000'],
         category: 'WORKS',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:07:43.228Z',
@@ -4071,11 +4837,59 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170828,
+                reference: '1',
+                title: 'Centrales en toiture',
+                description: '-',
+                valueInEur: 1750000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719808,
+                cpvAsString: ['45261215'],
+                createdAt: '2025-04-04T04:07:43.228Z',
+                updatedAt: '2025-04-04T04:07:43.228Z',
+                cpvs: [
+                    {
+                        code: '45261215',
+                        title: 'Travaux de couverture de panneaux solaires',
+                    },
+                ],
+            },
+            {
+                id: 2170829,
+                reference: '2',
+                title: 'Ombrières de parking',
+                description: '-',
+                valueInEur: 980000,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719808,
+                cpvAsString: ['09332000'],
+                createdAt: '2025-04-04T04:07:43.228Z',
+                updatedAt: '2025-04-04T04:07:43.228Z',
+                cpvs: [
+                    {
+                        code: '09332000',
+                        title: 'Installations solaires',
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '45261215',
+                title: 'Travaux de couverture de panneaux solaires',
+            },
+            {
+                code: '09332000',
+                title: 'Installations solaires',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4085,7 +4899,7 @@ export const tenders = [
         id: 1719807,
         title:
             'Assurances dommages ouvrages et tout risque chantier pour la construction de 32 logements collectifs - opération général larminat à alès',
-        cpvAsString: [],
+        cpvAsString: ['66510000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:06:51.367Z',
@@ -4191,7 +5005,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '66510000',
+                title: "Services d'assurance",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4201,7 +5020,7 @@ export const tenders = [
         id: 1719806,
         title:
             'Controles et verifications periodiques des equipements et installations techniques de la ville de tarascon',
-        cpvAsString: [],
+        cpvAsString: ['71630000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:06:40.695Z',
@@ -4314,11 +5133,74 @@ export const tenders = [
         dceRequestStatus: 'WAITING',
         isRenewal: false,
         markedAsRenewalAt: null,
-        lots: [],
+        lots: [
+            {
+                id: 2170830,
+                reference: '1',
+                title: 'Installations électriques',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719806,
+                cpvAsString: ['71630000'],
+                createdAt: '2025-04-04T04:06:40.695Z',
+                updatedAt: '2025-04-04T04:06:40.695Z',
+                cpvs: [
+                    {
+                        code: '71630000',
+                        title: "Services de contrôle et d'essais techniques",
+                    },
+                ],
+            },
+            {
+                id: 2170831,
+                reference: '2',
+                title: 'Ascenseurs et appareils de levage',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719806,
+                cpvAsString: ['71630000'],
+                createdAt: '2025-04-04T04:06:40.695Z',
+                updatedAt: '2025-04-04T04:06:40.695Z',
+                cpvs: [
+                    {
+                        code: '71630000',
+                        title: "Services de contrôle et d'essais techniques",
+                    },
+                ],
+            },
+            {
+                id: 2170832,
+                reference: '3',
+                title: 'Sécurité incendie et désenfumage',
+                description: '-',
+                valueInEur: 0,
+                durationInMonths: null,
+                executionLocationString: null,
+                tenderId: 1719806,
+                cpvAsString: ['71630000'],
+                createdAt: '2025-04-04T04:06:40.695Z',
+                updatedAt: '2025-04-04T04:06:40.695Z',
+                cpvs: [
+                    {
+                        code: '71630000',
+                        title: "Services de contrôle et d'essais techniques",
+                    },
+                ],
+            },
+        ],
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71630000',
+                title: "Services de contrôle et d'essais techniques",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4328,7 +5210,7 @@ export const tenders = [
         id: 1719805,
         title:
             "Nettoyage ultra-proprete du centre d'imagerie moleculaire de la guadeloupe",
-        cpvAsString: [],
+        cpvAsString: ['90910000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:06:30.339Z',
@@ -4440,7 +5322,12 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '90910000',
+                title: 'Services de nettoyage',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4449,7 +5336,7 @@ export const tenders = [
     {
         id: 1719804,
         title: 'Evaluation environnementale du scot sud gard',
-        cpvAsString: [],
+        cpvAsString: ['90712000', '71313000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:06:18.734Z',
@@ -4564,7 +5451,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '90712000',
+                title: 'Planification environnementale',
+            },
+            {
+                code: '71313000',
+                title: "Services de conseil en ingénierie de l'environnement",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4574,7 +5470,7 @@ export const tenders = [
         id: 1719803,
         title:
             "Assistance à maîtrise d'ouvrage pour la conception d'une restauration municipale intergénérationnelle de noyelles sous lens",
-        cpvAsString: [],
+        cpvAsString: ['71356200', '71318000'],
         category: 'SERVICES',
         status: 'OPEN',
         publicationDate: '2025-04-04T04:06:06.907Z',
@@ -4691,7 +5587,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: false,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '71356200',
+                title: "Services d'assistance technique",
+            },
+            {
+                code: '71318000',
+                title: 'Services de conseil et de consultation en ingénierie',
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },
@@ -4885,7 +5790,7 @@ export const tenders = [
         id: 1719701,
         title:
             'Approvisionnement de hublots silice UV traités de 350 à 610 nm pour le Lidar TAMARIN',
-        cpvAsString: [],
+        cpvAsString: ['38620000', '38000000'],
         category: 'SUPPLIES',
         status: 'OPEN',
         publicationDate: '2025-04-04T00:14:55.210Z',
@@ -5001,7 +5906,16 @@ export const tenders = [
         interaction: null,
         isDurationInMonthLLMEnriched: true,
         isEstimatedValueInEurLLMEnriched: true,
-        cpvs: [],
+        cpvs: [
+            {
+                code: '38620000',
+                title: 'Matériel polarisant',
+            },
+            {
+                code: '38000000',
+                title: "Équipements de laboratoire, d'optique et de précision",
+            },
+        ],
         ragGenerability: {
             isGeneratable: true,
         },

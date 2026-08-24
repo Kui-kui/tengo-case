@@ -1,0 +1,26 @@
+.ds-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.0625rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ds-tag--neutral {
+  background: var(--surface-muted);
+  color: var(--text);
+}
+
+.ds-tag--success {
+  background: var(--status-open-bg);
+  color: var(--status-open-text);
+}
+
+.ds-tag--accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
