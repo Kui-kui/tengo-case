@@ -1,11 +1,19 @@
 import type { ReactNode } from 'react'
+import { useTenderDecisionMutation } from '../../../api/tenders'
+import { Button } from '../../../design-system/Button'
 import { Icon } from '../../../design-system/Icon'
 import { Tag } from '../../../design-system/Tag'
+import { useToast } from '../../../design-system/Toast'
 import { formatCompactEuros, formatDate, formatDuration, formatStatus } from '../../../lib/format'
-import type { Tender } from '../../../types/tender'
+import type { DecisionStatus, Tender } from '../../../types/tender'
 import './TenderCard.css'
 
 const EMPTY_VALUE = '—'
+
+const DECISION_TOASTS: Record<DecisionStatus, string> = {
+  REJECTED: "Appel d'offre rejeté",
+  TO_ANALYZE: "Appel d'offre ajouté à analyser",
+}
 
 type TenderCardProps = {
   tender: Tender
@@ -21,12 +29,18 @@ export function TenderCard({ tender }: TenderCardProps) {
 
   return (
     <article className="tender-card">
-      <p className="tender-card__buyer">
-        <BuyerLogo logoURL={tender.buyer?.logoURL ?? null} />
-        <span className="tender-card__buyer-name">{tender.buyerName ?? EMPTY_VALUE}</span>
-      </p>
+      <div className="tender-card__header">
+        <div className="tender-card__heading">
+          <p className="tender-card__buyer">
+            <BuyerLogo logoURL={tender.buyer?.logoURL ?? null} />
+            <span className="tender-card__buyer-name">{tender.buyerName ?? EMPTY_VALUE}</span>
+          </p>
 
-      <h2 className="tender-card__title">{tender.title}</h2>
+          <h2 className="tender-card__title">{tender.title}</h2>
+        </div>
+
+        <DecisionActions tenderId={tender.id} />
+      </div>
 
       <dl className="tender-card__facts">
         <Fact
@@ -74,6 +88,39 @@ export function TenderCard({ tender }: TenderCardProps) {
 
       {cpvLabels && <p className="tender-card__cpv">CPV · {cpvLabels}</p>}
     </article>
+  )
+}
+
+/** The two decisions the stream offers, recorded one tender at a time. */
+function DecisionActions({ tenderId }: { tenderId: number }) {
+  const { mutate, isPending } = useTenderDecisionMutation()
+  const showToast = useToast()
+
+  const decide = (decisionStatus: DecisionStatus) =>
+    mutate(
+      { tenderId, decisionStatus },
+      {
+        onSuccess: () =>
+          showToast({ variant: 'success', message: DECISION_TOASTS[decisionStatus] }),
+        onError: () =>
+          showToast({ variant: 'danger', message: "Échec de l'enregistrement, réessayez." }),
+      },
+    )
+
+  return (
+    <div className="tender-card__actions">
+      <Button variant="danger" icon="close" disabled={isPending} onClick={() => decide('REJECTED')}>
+        Rejeter
+      </Button>
+      <Button
+        variant="accent"
+        icon="check"
+        disabled={isPending}
+        onClick={() => decide('TO_ANALYZE')}
+      >
+        À analyser
+      </Button>
+    </div>
   )
 }
 

@@ -26,7 +26,9 @@ export function StreamPage() {
     )
   }
 
-  if (tenders.length === 0) {
+  // With every loaded tender decided on, the list empties out while the stream still has more
+  // to give — the sentinel below is left to pull the next page in instead of the empty state.
+  if (tenders.length === 0 && !hasNextPage) {
     return <p className="stream__notice">Il n'y a aucun appel d'offre à traiter</p>
   }
 

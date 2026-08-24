@@ -8,6 +8,11 @@
   --text-muted: #6b7280;
   --accent: #3b6ef5;
   --accent-soft: #e6edff;
+  --accent-soft-hover: #d6e2ff;
+  --success: #16a34a;
+  --danger: #d64550;
+  --danger-soft: #fdeceb;
+  --danger-soft-hover: #fbdcda;
   --enriched: #5b7cfa;
   --sparkle: #a78bfa;
   --status-open-bg: #dcf5e6;
