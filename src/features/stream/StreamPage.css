@@ -1,0 +1,26 @@
+.stream {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.stream__header {
+  margin-bottom: 1.5rem;
+}
+
+.stream__title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.stream__empty {
+  margin: 0;
+  padding: 4rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-muted);
+  text-align: center;
+}
