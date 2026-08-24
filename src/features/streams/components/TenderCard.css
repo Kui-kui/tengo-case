@@ -38,23 +38,10 @@
 
 .tender-card__actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.25rem;
   flex-shrink: 0;
+  gap: 0.5rem;
   /* Pulls the buttons level with the buyer line rather than below it. */
   margin-top: -0.25rem;
-}
-
-.tender-card__buttons {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.tender-card__actions-error {
-  margin: 0;
-  color: var(--danger);
-  font-size: 0.8125rem;
 }
 
 .tender-card__buyer-name {
@@ -164,7 +151,6 @@
   }
 
   .tender-card__actions {
-    align-items: flex-start;
     margin-top: 0;
   }
 
