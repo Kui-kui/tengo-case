@@ -1,4 +1,5 @@
-import { createRootRoute, Outlet } from '@tanstack/react-router'
+import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
+import './root.css'
 
 export const rootRoute = createRootRoute({
   component: RootLayout,
@@ -7,7 +8,14 @@ export const rootRoute = createRootRoute({
 function RootLayout() {
   return (
     <div className="app-shell">
-      <Outlet />
+      <header className="app-header">
+        <Link to="/flux" className="app-header__brand">
+          Tengo
+        </Link>
+      </header>
+      <main className="app-main">
+        <Outlet />
+      </main>
     </div>
   )
 }
