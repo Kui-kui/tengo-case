@@ -67,10 +67,15 @@ is off).
 | `npm run dev` / `npm start` | Vite dev server |
 | `npm run build` | `tsc -b` then `vite build` |
 | `npm run preview` | Serve the production build |
-| `npm run lint` | ESLint over the whole repo |
+| `npm run lint` | `biome check .` — lint + format check + import sorting |
+| `npm run lint:fix` | Same, applying every safe fix |
 | `npm run typecheck` | `tsc -b --noEmit` across both tsconfig projects |
 
 ## Conventions
 
+- Linting *and* formatting are handled by **Biome** (`biome.json`); ESLint and
+  Prettier are not used. Style: single quotes, no semicolons, trailing commas,
+  2-space indent, 100 columns. Imports are sorted by Biome's assist action.
+- `package-lock.json` and the `backend-mock/database.js` fixture are excluded
+  from Biome so the dataset keeps its original shape.
 - ESM everywhere (`"type": "module"`), including `backend-mock`.
-- Existing files use single quotes, no semicolons, 2-space indent.
